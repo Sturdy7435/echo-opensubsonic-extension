@@ -14,4 +14,4 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "echo-extension-template"
+rootProject.name = "Echo OpenSubsonic Extension"

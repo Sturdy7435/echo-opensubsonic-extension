@@ -16,12 +16,8 @@ import dev.brahmkshatriya.echo.models.toFeedPage
 import dev.brahmkshatriya.echo.models.toStreamMedia
 import dev.brahmkshatriya.echo.models.track
 
-/**
- * The `@Extension` identifier must match the `extension("<id>")` entry in `build.gradle.kts`
- * (or omit the argument to match the Kotlin property name).
- */
-@Extension("example")
-val example = extension {
+@Extension("opensubsonic")
+val echoOpensubsonicExtension = extension {
     val highQuality by settings.switch(
         key = "high_quality",
         title = "Prefer High Quality",

@@ -37,5 +37,5 @@ Allows streaming music from Subsonic-compatible servers such as Navidrome.
   by [@brahmkshatriya](https://github.com/brahmkshatriya): host app for this extension.
 - **[Echo Jellyfin Extension](https://gitlab.com/Secozzi/echo-jellyfin-extension)**
   by [@Secozzi](https://gitlab.com/Secozzi): starting point and code reference.
-- **[OpenSubsonic](https://opensubsonic.netlify.app)**: API reference.
+- **[OpenSubsonic](https://opensubsonic.netlify.app)**: API reference and icon.
 - **[Navidrome](https://www.navidrome.org)**: demo server used for testing.

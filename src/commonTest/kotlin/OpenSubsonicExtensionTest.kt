@@ -14,7 +14,7 @@ import kotlin.test.assertIs
 import kotlin.test.assertTrue
 import kotlin.time.Duration.Companion.seconds
 
-class ExampleExtensionTest {
+class OpenSubsonicExtensionTest {
     private fun EchoTestConfig.configureExample() {
         id = "example"
         packageId = "dev.brahmkshatriya.echo.extension.example"
@@ -27,7 +27,7 @@ class ExampleExtensionTest {
 
     @Test
     fun homeSearchTrackAndStreamWork() = runTest(timeout = 30.seconds) {
-        example.test(start = true, configure = { configureExample() }) {
+        echoOpensubsonicExtension.test(start = true, configure = { configureExample() }) {
             assertTrue(Capability.HomeFeed in extension.capabilities)
             assertTrue(Capability.SearchFeed in extension.capabilities)
             assertTrue(Capability.TrackStream in extension.capabilities)
@@ -51,7 +51,7 @@ class ExampleExtensionTest {
 
     @Test
     fun clearCacheActionShowsMessage() = runTest(timeout = 30.seconds) {
-        example.test(start = true, configure = { configureExample() }) {
+        echoOpensubsonicExtension.test(start = true, configure = { configureExample() }) {
             extension.invokeSettingAction("clear_cache")
             assertTrue(messages.any { it.text == "Cache cleared" })
         }
