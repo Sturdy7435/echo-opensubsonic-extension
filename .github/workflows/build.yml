@@ -49,9 +49,10 @@ jobs:
             make_latest="true"
             is_prerelease="false"
           else
-            short_sha="${GITHUB_SHA::7}"
-            tag="nightly-$short_sha"
-            title="Nightly $short_sha"
+            nightly_date="$(date -u +%Y%m%d)"
+            run_number="$(printf '%06d' "$GITHUB_RUN_NUMBER")"
+            tag="nightly-$nightly_date.$run_number"
+            title="Nightly $nightly_date.$run_number"
             make_latest="false"
             is_prerelease="true"
           fi
