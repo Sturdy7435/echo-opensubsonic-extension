@@ -27,7 +27,7 @@ class OpenSubsonicExtensionTest {
 
     @Test
     fun homeSearchTrackAndStreamWork() = runTest(timeout = 30.seconds) {
-        echoOpensubsonicExtension.test(start = true, configure = { configureExample() }) {
+        opensubsonic.test(start = true, configure = { configureExample() }) {
             assertTrue(Capability.HomeFeed in extension.capabilities)
             assertTrue(Capability.SearchFeed in extension.capabilities)
             assertTrue(Capability.TrackStream in extension.capabilities)
@@ -51,7 +51,7 @@ class OpenSubsonicExtensionTest {
 
     @Test
     fun clearCacheActionShowsMessage() = runTest(timeout = 30.seconds) {
-        echoOpensubsonicExtension.test(start = true, configure = { configureExample() }) {
+        opensubsonic.test(start = true, configure = { configureExample() }) {
             extension.invokeSettingAction("clear_cache")
             assertTrue(messages.any { it.text == "Cache cleared" })
         }
